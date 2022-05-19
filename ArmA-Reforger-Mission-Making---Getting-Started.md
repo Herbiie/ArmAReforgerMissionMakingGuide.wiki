@@ -267,13 +267,11 @@ Select your image and click "Open", and it will automatically convert to the req
 
 ![image](https://user-images.githubusercontent.com/12444116/169402383-70579914-9ad8-4258-b39c-9ae92ca521f6.png)
 
-
+![image](https://user-images.githubusercontent.com/12444116/169402423-23d4eead-1f96-4199-b5dd-830df45ca326.png)
 
 Then to save, click "Workbench" and then select "Save" or "Save All":
 
 ![image](https://user-images.githubusercontent.com/12444116/169393903-3bd1e7c6-c30d-4c4e-a5a5-7417adb91e1e.png)
-
-![image](https://user-images.githubusercontent.com/12444116/169402423-23d4eead-1f96-4199-b5dd-830df45ca326.png)
 
 Set the Icon, Loading Screen and Preview Image to be this .edds (it can be different images). The .edds file **must** be in your project folder:
 
