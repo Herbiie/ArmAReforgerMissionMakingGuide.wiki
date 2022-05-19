@@ -11,6 +11,7 @@ To download the ArmA Reforger tools go to your Steam library and select the tick
 ![image](https://user-images.githubusercontent.com/12444116/169336203-9b907a6c-46c8-4f1f-af76-f2b27d0eeae4.png)
 
 Once its downloaded and you open it up, you have to create a new project - this is essentially creating the mission folder that the ArmA Reforger Tools will save everything. For this tutorial I've called this "My First Mission" and put it in a folder linked to this GitHub (the default should be fine). If, going forward, you have Mod Dependencies, you can add them here:
+
 ![image](https://user-images.githubusercontent.com/12444116/169336723-557b2f7a-a180-4def-853c-6ee11db71d78.png)
 
 Once you've opened your project, click on the "World Editor" under quick launch:
@@ -139,4 +140,45 @@ Exciting times - at this point you can actually join the game! Click on the gree
 ![image](https://user-images.githubusercontent.com/12444116/169352393-0562edb3-8b36-4656-aee2-a5beeeb99660.png)
 
 Press "Escape" on your keyboard to return to the editor.
+
+# Adding AI
+Now we need some people to shoot...
+
+## Adding AI World
+Before we add any AI groups, however, we need to add what's called an "AI World." This is basically activating the AI - I suspect there's some clever functionality to this to allow modding of AI behaviour, but for now we'll go with the default prefab.
+
+Firstly, change your active layer back to system. Then navigate in the Resource Browser to ArmAReforger>Prefabs>AI and drag "SCR_AirWorld.et" into the map:
+![image](https://user-images.githubusercontent.com/12444116/169353163-b197b471-6d68-465f-ad2a-bc49b933db5e.png)
+
+Now we've done this, we need to add a Navmesh. This tells the AI where it can move. Click on the SCR_AIWorld_1 and select "NavmeshWorldComponent" from the Object Properties:
+
+![image](https://user-images.githubusercontent.com/12444116/169353529-4e5c3a93-ae19-4c2f-8acd-2a3eb474b2a1.png)
+
+Then click the ... next to Navmesh file:
+
+![image](https://user-images.githubusercontent.com/12444116/169353679-7763e96c-77ba-4669-a6e3-35f8fa8721b2.png)
+
+The one I've been using has been ArmAReforger>Worlds>MP>CTI_Campaign_Eden.nmn:
+
+![image](https://user-images.githubusercontent.com/12444116/169353834-da2b7bf6-4e99-49b0-9d73-70d353342b1f.png)
+
+And click OK. Now your AI will know where they can walk! If you want vehicles, I think you can Enable the second NavmeshWorldComponent and add the vehicle NavMesh file.
+
+## Adding an AI Group
+Once again we'll be using one of the prefab groups, but I will be showing you how to add new soliders. Adding a base group just means you'll have to add all of the soldiers manually!
+
+Firstly, set OPFOR as your active layer. Then, in the Resource Browser, navigate to ArmAReforger>Prefabs>Groups>OPFOR, and select which group you want to spawn - I'll be going with "Group_USSR_MachineGunTeam.et":
+![image](https://user-images.githubusercontent.com/12444116/169354357-04071a47-27c2-4e55-ac66-f2021d92fa84.png)
+
+Whereever you drag this object, the group will spawn (so long as you have ticked the "Spawn Immediately" box, which is on be default). However, my group is a little small, so I want to add a couple of soldiers!
+
+This is done by going on the Object Properties and clicking the + symbol next to Unit Prefab Slots:
+
+![image](https://user-images.githubusercontent.com/12444116/169354607-132624ea-eca2-4342-83fa-1052f7df073a.png)
+
+Once you've clicked the +, it'll add an empty slot. You need to tell the tool which character ou want to use, so click the .. symbol on the 2 row:
+
+![image](https://user-images.githubusercontent.com/12444116/169354765-2d4da755-a690-40e3-84c9-88c2547d084d.png)
+
+
 
