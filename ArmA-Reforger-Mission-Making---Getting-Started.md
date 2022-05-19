@@ -37,6 +37,7 @@ At the moment we have the Everon map open in the editor - so you are editting th
 Now it'll probably drop you back in the ocean at the bottom left hand corner, but don't worry, you can navigate back to the island in the same way!
 
 Now one of the things we don't want to do is to accidentally move buildings around when we're trying to place things. SO right click ont he default layer under Eden and click on "Lock." You'll still be able to select objects on the Eden default layer, however you won't be able to delete or edits things.
+
 ![image](https://user-images.githubusercontent.com/12444116/169341248-f448d2a2-a6a0-44a4-a000-23a46f05445c.png)
 
 When it's locked the layer should look like this:
