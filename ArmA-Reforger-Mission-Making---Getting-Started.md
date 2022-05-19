@@ -132,6 +132,8 @@ On Object Properties at the right, click on the component "SCR_AutomaticRespawnH
 Then select Forced Faction as the US (you can also force a loadout, otherwise you'll be randomly assigned one of the US loadouts):
 ![image](https://user-images.githubusercontent.com/12444116/169352284-adfe5afd-0bbc-477a-80d2-d0f0a2be1316.png)
 
+**If you get a -1, try saving the world and reopening it, or even just clicking on a different object then clicking back on.**
+
 
 Exciting times - at this point you can actually join the game! Click on the green "Play" icon to spawn in!
 ![image](https://user-images.githubusercontent.com/12444116/169351499-04f09e09-93ed-4c44-b8da-d7807a071c96.png)
