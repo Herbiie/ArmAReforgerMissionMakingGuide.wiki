@@ -81,3 +81,25 @@ If you check the Object Properties you can see that it adds two Playable Faction
 ![image](https://user-images.githubusercontent.com/12444116/169346739-05b23892-2f8e-4eb6-be2b-5d05fbc79941.png)
 
 ## Loadouts
+Loadouts are again managed by a Loadout Manager, and again we'll be using the prefab that adds loadouts for the US and USSR factions. This can be found under ArmAReforger>Prefabs>MP>Managers>Loadouts, and is called "LoadoutManager_USxUSSR.et":
+![image](https://user-images.githubusercontent.com/12444116/169347716-53de6005-c6fa-44a2-a8bf-af5d8b241458.png)
+
+Once you've added it, if you check the Object Properties you'll see 10 Player Loadouts, 5 for the US and 5 for the USSR:
+
+![image](https://user-images.githubusercontent.com/12444116/169347989-fd6437e3-d452-4198-974c-88b1bd964021.png)
+
+## Perception and HitReg Managers
+Now in order for the game to work properly, you need to drop in prefab Perception and HitReg managers. Honestly right now I'm not 100% sure what they do, except that perception is to do with seeing things and hitreg is presumable to do with hit registration.
+
+The prefab perception manager can be found under ArmAReforger>Prefabs>World>Game and the HitReg manager under ArmA Reforger>Prefabs>MP:
+
+![image](https://user-images.githubusercontent.com/12444116/169348404-9ee347a3-045a-4697-b2f6-6ab326cd1612.png)
+
+![image](https://user-images.githubusercontent.com/12444116/169348510-572999eb-5eb9-48f5-9acb-c92a893bcc6d.png)
+
+OK, we're now ready to start adding some soldiers! Your hierarchy should look something like this:
+![image](https://user-images.githubusercontent.com/12444116/169348750-8b911d9e-2468-4ab7-9529-857eea39996c.png)
+
+
+
+
