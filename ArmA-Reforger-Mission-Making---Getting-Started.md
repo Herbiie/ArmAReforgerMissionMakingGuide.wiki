@@ -1,6 +1,6 @@
 I'll qualify everything I'm about to type with this:
 I don't actually know what I'm doing yet. Cool, let's jump right in!
-Props to Zeal, dave_pilot and Exo for their help!
+Props to Zeal, dave_pilot and Exo for their help, and Damodredd for their support!
 
 This guide is making missions from scratch - not copying existing missions (which is probably easier to start with). So far this guide will get you in game with AI moving around. And for now I'll only be using PreFabs for everything!
 
@@ -141,7 +141,7 @@ Exciting times - at this point you can actually join the game! Click on the gree
 
 ![image](https://user-images.githubusercontent.com/12444116/169352393-0562edb3-8b36-4656-aee2-a5beeeb99660.png)
 
-Press "Escape" on your keyboard to return to the editor.
+Press "Escape" on your keyboard to return to the editor (Control + Escape will bring up the ingame menu).
 
 # Adding AI
 Now we need some people to shoot...
@@ -167,7 +167,7 @@ The one I've been using has been ArmAReforger>Worlds>MP>CTI_Campaign_Eden.nmn:
 And click OK. Now your AI will know where they can walk! If you want vehicles, I think you can Enable the second NavmeshWorldComponent and add the vehicle NavMesh file.
 
 ## Adding an AI Group
-Once again we'll be using one of the prefab groups, but I will be showing you how to add new soliders. Adding a base group just means you'll have to add all of the soldiers manually!
+Once again we'll be using one of the prefab groups, but I will be showing you how to add new soldiers. Adding a base group just means you'll have to add all of the soldiers manually!
 
 Firstly, set OPFOR as your active layer. Then, in the Resource Browser, navigate to ArmAReforger>Prefabs>Groups>OPFOR, and select which group you want to spawn - I'll be going with "Group_USSR_MachineGunTeam.et":
 ![image](https://user-images.githubusercontent.com/12444116/169354357-04071a47-27c2-4e55-ac66-f2021d92fa84.png)
@@ -188,6 +188,28 @@ Then navigate to ArmAReforger>Prefabs>Characters>Factions>OPFOR>USSR_Army and se
 
 I've added an RTO too for good measure. Your AI group will be stood whereever you put it and will react to incoming fire or seeing and enemy etc. Click the green play button and go fight them if you like!
 
+## Adding waypoints
+Let's get these guys moving. ArmA Reforger adds quite a few waypoints, some that seem to act (to some extent) like the BIS_fnc_taskDefend and BIS_fnc_taskattack functions of ArmA 3.
+
+Waypoints can be added (there may be other ways) by adding one from the Resource Browser. You can find the prefab waypoints under ArmaReforger>Prefabs>AI>Waypoints. I'm adding an Attack waypoint:
+![image](https://user-images.githubusercontent.com/12444116/169358580-c086717a-05ae-44a1-b7e9-4f4b6fdc34f3.png)
+
+Under Object Properties give the Waypoint a Name, I'm calling mine "Attack1":
+
+![image](https://user-images.githubusercontent.com/12444116/169358676-2bb1582e-0665-4685-8d41-4b09c0709d65.png)
+
+Go back to your AI squad, go to the Object Properties and scroll down to Group Waypoints. Click on the + next to "Static Waypoints" (not Scripted):
+
+![image](https://user-images.githubusercontent.com/12444116/169357901-b620b158-75f1-4df3-abd0-4471d5d4572c.png)
+
+Type in the name of your waypoint:
+![image](https://user-images.githubusercontent.com/12444116/169358749-e68504c5-6b8c-4436-aef4-733ebb63a08a.png)
+
+The AI will now move to attack that position!
+
+You can reuse the same waypoint for multiple groups, to have several squads attacking the same position. 
+
+I've now updated my mission to have a company of USSR infantry assaulting a platoon+ of US troops, with Defend waypoints:
 
 
 
