@@ -203,6 +203,7 @@ Go back to your AI squad, go to the Object Properties and scroll down to Group W
 ![image](https://user-images.githubusercontent.com/12444116/169357901-b620b158-75f1-4df3-abd0-4471d5d4572c.png)
 
 Type in the name of your waypoint:
+
 ![image](https://user-images.githubusercontent.com/12444116/169358749-e68504c5-6b8c-4436-aef4-733ebb63a08a.png)
 
 The AI will now move to attack that position!
@@ -211,5 +212,9 @@ You can reuse the same waypoint for multiple groups, to have several squads atta
 
 I've now updated my mission to have a company of USSR infantry assaulting a platoon+ of US troops, with Defend waypoints:
 
+![image](https://user-images.githubusercontent.com/12444116/169360507-d9f23724-d064-48a9-8b67-147dbe394c9e.png)
+
+
+**This is as far I have worked things out now, but publishing should be fairly straight forward and added soonTM**
 
 
