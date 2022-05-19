@@ -182,5 +182,12 @@ Once you've clicked the +, it'll add an empty slot. You need to tell the tool wh
 
 ![image](https://user-images.githubusercontent.com/12444116/169354765-2d4da755-a690-40e3-84c9-88c2547d084d.png)
 
+Then navigate to ArmAReforger>Prefabs>Characters>Factions>OPFOR>USSR_Army and select the character you want, I've gone for a Rifleman:
+
+![image](https://user-images.githubusercontent.com/12444116/169355559-3f22cb35-36e8-4971-ba4b-eab83066981d.png)
+
+I've added an RTO too for good measure. Your AI group will be stood whereever you put it and will react to incoming fire or seeing and enemy etc. Click the green play button and go fight them if you like!
+
+
 
 
