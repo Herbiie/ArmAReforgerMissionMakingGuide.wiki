@@ -44,13 +44,25 @@ When it's locked the layer should look like this:
 
 ![image](https://user-images.githubusercontent.com/12444116/169341460-30d55dd4-072e-47d6-85ca-c87530d7ff2b.png)
 
-Now we need to save our Sub Scene.  Save it by going onto "File" and clicking "Save World As":
+Now we need to save our Sub Scene. First, we need to create a new folder in the project folder called "Worlds." (**N.B. When writing this tutorial the first time around I did not do this bit so some of the screenshots may not match**). Go back to the Resource Browser, it should still be open as a different window to the World Editor.
+
+When in the Resource Browser click on "create" (**ignore the files in my project folder, this is a mistake**):
+
+![image](https://user-images.githubusercontent.com/12444116/169386821-9f20e106-d747-49f1-9d60-3cdfb3a4737b.png)
+
+Select "New Folder" and call it "Worlds":
+
+![image](https://user-images.githubusercontent.com/12444116/169386908-f293f1ec-8dcc-440e-b99c-985c3ff74925.png)
+
+
+Save it by going onto "File" and clicking "Save World As":
 
 ![image](https://user-images.githubusercontent.com/12444116/169341799-0b558908-2038-49a3-baf9-f0c8ecca1bf7.png)
 
-I'm just going to call mine "MyFirstMissionWorld", and select your project folder.
+I'm just going to call mine "MyFirstMissionWorld", and select the worlds folder within your project folder.
 
-![image](https://user-images.githubusercontent.com/12444116/169341984-1f5b5b91-b922-44e6-8d4b-a638f5199b64.png)
+![image](https://user-images.githubusercontent.com/12444116/169387281-c6fb467a-44df-4785-b9a2-af2fc4c4902f.png)
+
 
 ## Creating Layers
 Now in order to keep things neat and tidy, we're going to need to create layers. I suggest three at the moment for a basic mission - System, BluFor and OpFor - but really it's entirely up to you. I don't think layers have a function other than neatness. To create a layer, right click on your world (mine's name isn't showing for some reason) and "Create Layer." You can also rename the default layer:
@@ -215,7 +227,84 @@ I've now updated my mission to have a company of USSR infantry assaulting a plat
 
 ![image](https://user-images.githubusercontent.com/12444116/169360507-d9f23724-d064-48a9-8b67-147dbe394c9e.png)
 
+# Publishing Your Scenario
+To publish your scenario we need to give Reforger some more information about it. Make sure you save your world in the world editor and then close it. Reopen the Enfusion Workbench Resource Browser - this should still be open in another window and will look something like this (with different errors):
+![image](https://user-images.githubusercontent.com/12444116/169387621-551434a7-5d63-48ad-b1e6-c73eeb55005c.png)
 
-**This is as far I have worked things out now, but publishing should be fairly straight forward and added soonTM**
+We need to create a new folder called "Missions" by clicking on the Create button:
+![image](https://user-images.githubusercontent.com/12444116/169387747-20ee1ef3-d3bb-40a8-8a11-9b78c7cd899c.png)
+
+Selecting "New Folder" and calling it "Missions":
+
+![image](https://user-images.githubusercontent.com/12444116/169391353-2f4acb2c-9a73-4128-968c-65eb49ecf2dd.png)
+
+Inside the Missions folder click on "Create" again and create a "Config file":
+
+![image](https://user-images.githubusercontent.com/12444116/169392009-b1233698-1884-4405-a3d7-1c9cbb013766.png)
+
+Type in a name (I called mine Herbiie Tutorial Mission), and select SCR_MissionHeader from the list:
+![image](https://user-images.githubusercontent.com/12444116/169392372-ba8d040f-8ec9-42c3-8c96-21e03e024d04.png)
+
+Double click on the new .conf file to open the Config Editor view:
+
+![image](https://user-images.githubusercontent.com/12444116/169392609-d8e8f0af-b3e2-481c-82ed-65284eedf675.png)
+
+Click on the ".." by the World field and select the Mission World we created earlier (in the Worlds folder of your project folder):
+
+![image](https://user-images.githubusercontent.com/12444116/169392928-065e2bf1-afb3-4b8d-bd0e-d368b25a5b91.png)
+
+![image](https://user-images.githubusercontent.com/12444116/169393014-8816c570-309e-4fb6-b38d-51dd466bf2a6.png)
+
+Fill out the remaining fields as you like:
+
+![image](https://user-images.githubusercontent.com/12444116/169393739-330941d4-ba6a-40f8-acec-aebbe35a9c21.png)
+
+For the Icon, Loading Screen and Preview Image the defaults are not functional. So, you need to make your own image! Make a JPG that is 576x324 pixels, and save it anywhere. Then go to your project folder and click "Import":
+
+![image](https://user-images.githubusercontent.com/12444116/169402282-cbbb5104-5d58-42b4-862a-a4555bb423fe.png)
+
+Select your image and click "Open", and it will automatically convert to the required .edds file:
+
+![image](https://user-images.githubusercontent.com/12444116/169402383-70579914-9ad8-4258-b39c-9ae92ca521f6.png)
+
+
+
+Then to save, click "Workbench" and then select "Save" or "Save All":
+
+![image](https://user-images.githubusercontent.com/12444116/169393903-3bd1e7c6-c30d-4c4e-a5a5-7417adb91e1e.png)
+
+![image](https://user-images.githubusercontent.com/12444116/169402423-23d4eead-1f96-4199-b5dd-830df45ca326.png)
+
+Set the Icon, Loading Screen and Preview Image to be this .edds (it can be different images). The .edds file **must** be in your project folder:
+
+![image](https://user-images.githubusercontent.com/12444116/169402632-22a32397-4d7a-4079-84cf-27c25e902ab0.png)
+
+
+Now if you close the workbench and open ArmA Reforger, it should appear.
+
+If it doesn't, as mine didn't, have no fear - you can publish your missions as a "Test".
+
+You publish your mission from the Workbench, by clicking on "Workbench" and then "Publish Your Project." You will need to be logged in to a BI account for this:
+
+![image](https://user-images.githubusercontent.com/12444116/169397988-9a436eac-84d0-419c-a65b-b30c22821a82.png)
+
+Fill in all of the fields (screenshots and tags are not required but help!) and set it to the appropriate Visbility. The preview image must be in your project folder:
+
+![image](https://user-images.githubusercontent.com/12444116/169403041-46b6e361-16cf-4b2c-aca5-e5ae90dfcee5.png)
+
+You then need to "Bundle" your project before it uploads by clicking the "Bundle" button":
+
+![image](https://user-images.githubusercontent.com/12444116/169403076-2ca71a7d-c8ea-4501-acc5-93a53dc6d820.png)
+
+If it works you will get this screen, yay:
+
+![image](https://user-images.githubusercontent.com/12444116/169403258-858eef1a-68c5-4189-b4bd-837e623ccfa4.png)
+
+Then click "Publish", and your mission will upload to the workshop! If you uploaded as "Test" you will have to select the "Test Mods" selection in the filters:
+
+![image](https://user-images.githubusercontent.com/12444116/169403654-ea6b8690-76c4-48ea-a5ac-6adb35e59e12.png)
+
+
+**This is as far I have worked things out**
 
 
