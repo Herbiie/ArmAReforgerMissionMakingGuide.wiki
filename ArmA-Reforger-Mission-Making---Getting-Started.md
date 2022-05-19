@@ -100,6 +100,27 @@ The prefab perception manager can be found under ArmAReforger>Prefabs>World>Game
 OK, we're now ready to start adding some soldiers! Your hierarchy should look something like this:
 ![image](https://user-images.githubusercontent.com/12444116/169348750-8b911d9e-2468-4ab7-9529-857eea39996c.png)
 
+# Adding Players
+So you can make groups Playable, similar to how ArmA 3 works, but I'm not that far into this yet so for now we'll add a Spawn point for us to start at! For a PvE mission you'll obviously do one spawn points for one faction, for PvP you'll need 2. For this though, I'm just going to add a US spawn point.
+
+## Change Active Layer
+Firstly, for neatness, we need to change the active layer from System to BluFor. Do this by right clicking the BluFor Layer and clicking "Set as active":
+
+![image](https://user-images.githubusercontent.com/12444116/169349996-001dbce6-b67d-419f-ac51-f44f833351e2.png)
+
+## Adding Spawn point
+In the Resource Browser navigate to ArmAReforger>Prefabs>MP>Spawning and drag "SpawnPoint_US.et" onto the map:
+![image](https://user-images.githubusercontent.com/12444116/169350230-9caa7140-10f4-41eb-897b-7380039c350d.png)
+
+
+Now the location of this one actually does matter, as it is where you will spawn! I'm doing a mission to defend the town of Laruns, so I'm going to drag the spawn point into the centre of town. It's best to move things that need to stick on the ground in the "Ground Manipulation" mode:
+
+![image](https://user-images.githubusercontent.com/12444116/169350865-a32e98d0-8f84-4aba-bae1-ddb7d8608b16.png)
+
+If your object does go into the sky or fall through the floor, don't panic, you can right click on it and select "Snap to ground" to put it at ground level:
+![image](https://user-images.githubusercontent.com/12444116/169351066-11378088-da5b-456a-ab27-9ee645a87c2d.png)
+
+
 
 
 
