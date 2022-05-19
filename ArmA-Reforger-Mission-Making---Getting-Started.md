@@ -2,7 +2,7 @@ I'll qualify everything I'm about to type with this:
 I don't actually know what I'm doing yet. Cool, let's jump right in!
 Props to Zeal, dave_pilot and Exo for their help, and Damodredd for their support!
 
-This guide is making missions from scratch - not copying existing missions (which is probably easier to start with). So far this guide will get you in game with AI moving around. And for now I'll only be using PreFabs for everything!
+This guide is making missions from scratch - not copying existing missions (which is probably easier to start with). This guide will be continuously updated as I learn to do more things.
 
 # Where to Make Missions
 There is no in-game mission editor for ArmA Reforger like there is for ArmA 3. There's the Game Master mode, which is similar to Zeus game play, but the actual scenario editing software is in the ArmA Reforger Tools. Whilst this will be much harder to learn, it also removes all of the barriers that the mission editor had in ArmA 3, so the possibilities are genuinely endless, even if the way to get there is much harder.
