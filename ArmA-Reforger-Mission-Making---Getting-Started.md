@@ -39,16 +39,20 @@ Now one of the things we don't want to do is to accidentally move buildings arou
 ![image](https://user-images.githubusercontent.com/12444116/169341248-f448d2a2-a6a0-44a4-a000-23a46f05445c.png)
 
 When it's locked the layer should look like this:
+
 ![image](https://user-images.githubusercontent.com/12444116/169341460-30d55dd4-072e-47d6-85ca-c87530d7ff2b.png)
 
 Now we need to save our Sub Scene.  Save it by going onto "File" and clicking "Save World As":
+
 ![image](https://user-images.githubusercontent.com/12444116/169341799-0b558908-2038-49a3-baf9-f0c8ecca1bf7.png)
 
 I'm just going to call mine "MyFirstMissionWorld", and select your project folder.
+
 ![image](https://user-images.githubusercontent.com/12444116/169341984-1f5b5b91-b922-44e6-8d4b-a638f5199b64.png)
 
 ## Creating Layers
 Now in order to keep things neat and tidy, we're going to need to create layers. I suggest three at the moment for a basic mission - System, BluFor and OpFor - but really it's entirely up to you. I don't think layers have a function other than neatness. To create a layer, right click on your world (mine's name isn't showing for some reason) and "Create Layer." You can also rename the default layer:
+
 ![image](https://user-images.githubusercontent.com/12444116/169342733-e3255db4-4ed9-45e5-8f8e-11178d7fb2e3.png)
 
 ![image](https://user-images.githubusercontent.com/12444116/169342771-e5d505a3-5b51-4686-9a69-f53b81c3f7fa.png)
@@ -59,3 +63,21 @@ So far we haven't actually told the tools that we're making a new scenario. The 
 For now, we'll use the Plain game mode PreFab already provided. Everything we add to the mission will be added via the Resource Browser, whether that's system managers, AI groups or even waypoints:
 ![image](https://user-images.githubusercontent.com/12444116/169344267-ed509af3-88e4-4c24-93a4-dbf790b75749.png)
 
+## Game Mode
+The first thing we're going to add is the GameMode. You can either use the search tool for this, or navigate to it by going on ArmAReforger>Prefabs>MP>Modes>Plain, then add it by clicking and dragging the .ent file onto the map (make sure your system layer is active):
+![image](https://user-images.githubusercontent.com/12444116/169344787-eb2bfde7-4c94-470a-b3db-2d241c10d0e0.png)
+
+On the right you can see the "Object Properties." This menu is very important, and we'll be coming onto it later:
+
+![image](https://user-images.githubusercontent.com/12444116/169345620-6144dc9f-6b53-430b-aa6f-bfc3af3101b7.png)
+
+At the moment, don't change anything on here. One thing to note is that this gives unlimited player respawns!
+
+## Factions
+Unlike ArmA 3, factions are not preset in the game. Each mission can prescribe its own factions, with their own flags. These are managed through Faction Manager modules. Again to keep things simple we'll use a PreFab Faction Module that adds factions for the US and USSR. This can be found in the Resource Browser under ArmAReforger>Prefabs>MP>Managers>Factions. The one we're going to use is "FactionManager_USxUSSR.et". Click and drag it onto the map as before:
+![image](https://user-images.githubusercontent.com/12444116/169346518-09be2090-6111-4524-9d94-966e628878c3.png)
+
+If you check the Object Properties you can see that it adds two Playable Factions - the US and USSR, with callsign and arsenal configs already defined:
+![image](https://user-images.githubusercontent.com/12444116/169346739-05b23892-2f8e-4eb6-be2b-5d05fbc79941.png)
+
+## Loadouts
