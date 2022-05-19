@@ -120,7 +120,23 @@ Now the location of this one actually does matter, as it is where you will spawn
 If your object does go into the sky or fall through the floor, don't panic, you can right click on it and select "Snap to ground" to put it at ground level:
 ![image](https://user-images.githubusercontent.com/12444116/169351066-11378088-da5b-456a-ab27-9ee645a87c2d.png)
 
+We'll have to force a faction, otherwise if we try to preview it won't know what to spawn us as and will stick us in the ocean. Navigate back to the Sysem layer and click on the GameMode_Plain1:
+
+![image](https://user-images.githubusercontent.com/12444116/169351985-7bddf951-88b7-4be6-b675-d53bb7fc9fb6.png)
+
+On Object Properties at the right, click on the component "SCR_AutomaticRespawnHandlerComponent":
+
+![image](https://user-images.githubusercontent.com/12444116/169352156-c7a819c8-7303-4d6f-9cc5-b8c95116c228.png)
+
+Then select Forced Faction as the US (you can also force a loadout, otherwise you'll be randomly assigned one of the US loadouts):
+![image](https://user-images.githubusercontent.com/12444116/169352284-adfe5afd-0bbc-477a-80d2-d0f0a2be1316.png)
 
 
+Exciting times - at this point you can actually join the game! Click on the green "Play" icon to spawn in!
+![image](https://user-images.githubusercontent.com/12444116/169351499-04f09e09-93ed-4c44-b8da-d7807a071c96.png)
 
+
+![image](https://user-images.githubusercontent.com/12444116/169352393-0562edb3-8b36-4656-aee2-a5beeeb99660.png)
+
+Press "Escape" on your keyboard to return to the editor.
 
