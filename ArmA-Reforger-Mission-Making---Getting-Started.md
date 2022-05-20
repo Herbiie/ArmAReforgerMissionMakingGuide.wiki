@@ -361,6 +361,47 @@ However, rather than the script above, I add in this script, which changes all t
 Now if all the US soldiers are killed and the player is also killed (even though they respawn), the mission will end as a USSR victory.
 
 
+# Fianlising the scenario
+We're almost there! There's a few more bits we need to do before we can call this a mission, however.
+
+## MP Managers
+The first is to add the additional managers - remember, we're starting from a completely blank slate! Make a new layer called "Managers", and make it your active layer.
+
+The first manager we'll add is the Camera Manager, which sets default camera settings and can be found under ArmaReforger?Prefabs>world>Game. I'm leaving them all as they are:
+
+![image](https://user-images.githubusercontent.com/12444116/169602177-3687e74e-edb8-475e-893d-a982dd1a2082.png)
+
+The next we'll add is the Scripted Chat Entity, which can be found udner ArmaReforger>Prefabs>MP. This sets up the default chat channels, so your players can start to communicate:
+
+![image](https://user-images.githubusercontent.com/12444116/169602384-4b3d8c6d-8975-472f-8350-a831325ea4fe.png)
+
+In the same place we'll find the MPDestructionManager, which handles destruction for multiplayer:
+
+![image](https://user-images.githubusercontent.com/12444116/169602587-5b7fb15d-dcc9-4b93-ae8b-dd27880ed64e.png)
+
+Now the map entity, which is found under ArmaReforger>Prefabs>World>Game. As we're on Everon, lets use the Everon Map Entity:
+
+![image](https://user-images.githubusercontent.com/12444116/169602771-1ea7f0c0-fe3c-4991-a9ba-57fd78aa57ef.png)
+
+In the same location we have the projectile Sounds Manager, where you can edit how far away shots can be heard:
+
+![image](https://user-images.githubusercontent.com/12444116/169602973-54201a2a-9357-48af-bc77-58c917c0052c.png)
+
+In the same location again there is the Time and Weather manager:
+
+![image](https://user-images.githubusercontent.com/12444116/169603198-2a59bffe-b82f-4b52-9589-e6e6b48f7bfd.png)
+
+This manager has a lot more options, most self explanatory, such as the time, the date, how long a day cycle is, how often the weather updates etc.:
+
+![image](https://user-images.githubusercontent.com/12444116/169603405-ebc0da2e-e5c5-4cb8-80a5-7db30dc69a8d.png)
+
+
+
+And finally we need to add the Radio Manager, to let our players talk on their radios, which is under ArmAReforger>Prefabs>radio:
+
+![image](https://user-images.githubusercontent.com/12444116/169603129-4583dc16-9cc6-4141-8931-f5d8f9391113.png)
+
+
 # Publishing Your Scenario
 To publish your scenario we need to give Reforger some more information about it. Make sure you save your world in the world editor and then close it. Reopen the Enfusion Workbench Resource Browser - this should still be open in another window and will look something like this (with different errors):
 ![image](https://user-images.githubusercontent.com/12444116/169387621-551434a7-5d63-48ad-b1e6-c73eeb55005c.png)
