@@ -227,6 +227,115 @@ I've now updated my mission to have a company of USSR infantry assaulting a plat
 
 ![image](https://user-images.githubusercontent.com/12444116/169360507-d9f23724-d064-48a9-8b67-147dbe394c9e.png)
 
+# Ending the Mission [IGNORE THIS FOR NOW IT DOESN'T WORK :(]
+We can't just keep playing indefinitely, so we need a way to end the mission. I'm going to have three endings:
+1. No OPFOR left in the area around the town.
+2. No BLUFOR left in the town.
+
+We're going to be doing this with **triggers** and a little bit of **scripting**.
+
+Firstly, add a new layer called "triggers" for all of your triggers to sit in, and make it the active layer.
+
+## Adding a trigger
+We'll be using a prefab base trigger that we add a script to. Navigate in the Resource Browser to ArmaReforger>Prefabs>MP>Campaign and drag the CampaignBuildingTriggerEntity.et into the game:
+
+![image](https://user-images.githubusercontent.com/12444116/169536204-9303ff44-dd73-474f-b095-0e513c60e1f3.png)
+
+The trigger are for this is quite small, but change it to 120 and you should have a big red sphere:
+
+![image](https://user-images.githubusercontent.com/12444116/169536308-8b1f49db-2273-44cf-9913-5604c02cd5d9.png)
+
+At the moment I haven't experimented with changing the shape type and have just kept it to a Sphere. The Sphere radius determines the size of the sphere, I've set mine to 500 because I want it to include the town and the surrounding area. Currently, the trigger won't activate, so we need to fill in some bits.
+
+Trigger Activation Type determines how it will be triggered - I'm just setting this to "All changes" for now, which seems to function more like a traditional trigger.
+
+Next we need to tell it how often to check, so tick the box next to "Periodic Queries." The update period is in seconds (I believe), so I have that at 0.1.
+
+Now finally we're onto the filters - this is telling the game what to trigger. At the moment it is set to "ChimeraCharacter", meaning that it is triggered by any character whether player or AI, OPFOR or BLUFOR:
+
+![image](https://user-images.githubusercontent.com/12444116/169537691-3c65b52d-5a28-4416-b6a3-e97cf5ceec4f.png)
+
+### Adding "No USSR in area" End Game Trigger
+For this trigger I want it only to activate for OpFor, so I'm changing the Class Filter to the Base Character Class for the USSR, which is "{5346CF7E39A65A6B}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Base". I found this under Arma>Reforger>Prefabs>Characters>Factions>OPFOR>USSR_Army, then right clicking "Copy Resource Name(S)" and deleting the .et:
+
+![image](https://user-images.githubusercontent.com/12444116/169547311-1e635693-5943-432c-abf2-84b9269df021.png)
+
+
+ So I type this into the "Class Filter" field:
+
+![image](https://user-images.githubusercontent.com/12444116/169538150-1bced2b9-f7d4-4b64-817f-44fcaa9e277f.png)
+
+Now the trigger will activate when it finds any USSR soldiers in it, and deactivate when there are no USSR soldiers in it. I'll be adding an "onDeactivation" script to end the game when there are no USSR soldiers in the trigger area.
+
+To do this I first need to name the trigger, I've just called it "Trigger1":
+
+![image](https://user-images.githubusercontent.com/12444116/169538661-4701d230-f067-48b1-9705-3317f5594825.png)
+
+Then click on the + symbol on the blue "Script" header, and select "OnDeactivate" from the list:
+
+![image](https://user-images.githubusercontent.com/12444116/169538834-7b5873c5-78a9-41c8-8d2f-b7c3fffa202e.png)
+
+This will automatically open the Script Editor - the World Editor will still be open in another window. Your screen should now look like this:
+
+![image](https://user-images.githubusercontent.com/12444116/169538956-a7b6b6ea-fbfa-4e5b-9e4e-29e549cfe883.png)
+
+Replace the "/* code here*/" with the following code:
+
+`SCR_BaseGameMode gameMode = SCR_BaseGameMode.Cast(GetGame().GetGameMode());
+Faction faction = GetGame().GetFactionManager().GetFactionByKey("US");
+int usIndex = GetGame().GetFactionManager().GetFactionIndex(faction);
+gameMode.EndGameMode(SCR_GameModeEndData.CreateSimple(SCR_GameModeEndData.ENDREASON_EDITOR_FACTION_VICTORY, -1, usIndex));`
+
+This script essentially works like this:
+The first line finds what the Game Mode is called and saves this to a variable "gameMode".
+The second line finds out which faction is US and saves this to a variable "faction".
+The third line finds what the faction index of the "faction" variable is and saves this as "usIndex".
+The fourth line tells the game to end the mission as a victory for the faction at "usIndex", which is the US/
+
+![image](https://user-images.githubusercontent.com/12444116/169539556-29f8cda2-6f78-48bb-b4e2-15998e0d9056.png)
+
+
+Before we save we can "validate" the script in the script editor, essentially asking the editor to check for any script errors (rather than having to load the game and catch the big black box of doom or check the logs as before!). Click on Build?Validate Scripts:
+
+![image](https://user-images.githubusercontent.com/12444116/169539788-e7af7b37-f93f-429d-abbe-7b6b1e222cba.png)
+
+If the script works you should get this pop up:
+
+![image](https://user-images.githubusercontent.com/12444116/169539864-69774859-e745-447d-b2e5-93fa770a5f58.png)
+
+Use this validation method to save your scripts and ensure there are no errors.
+
+Back on the World Editor, the mission should now end when there are no USSR soldiers in the big red circle.
+
+One final point is that the trigger is currently "Drawn" - meaning it is visible ingame! Disable this by going back on the Trigger Object in the World Editor and unChecked the "Draw Shape" button:
+
+![image](https://user-images.githubusercontent.com/12444116/169540131-e70efa4f-897f-4d55-91ec-5bcea5d3d8e9.png)
+
+The big red circle will now disappear.
+
+### Adding "No US in area" End Game Trigger
+We can also lose this battle! Add another trigger and repeat the steps above (Trigger Activation Type, Periodic Queries, Update Period). However, in Class Filter, instead of "Character_USSR_Base" type in "{836E7E39AAC5888B}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Base":
+
+![image](https://user-images.githubusercontent.com/12444116/169540791-fa619b17-9b39-47a6-8260-90bccf21f394.png)
+
+Name this trigger again and add the onDeactivate script as above. If the script editor doesn't automatically open,click the "Edit" button nex to the script:
+
+![image](https://user-images.githubusercontent.com/12444116/169540961-2bba229c-4aca-40ba-840a-c1bceda8db8b.png)
+
+And the code we are adding is:
+`SCR_BaseGameMode gameMode = SCR_BaseGameMode.Cast(GetGame().GetGameMode());
+Faction faction = GetGame().GetFactionManager().GetFactionByKey("USSR");
+int ussrIndex = GetGame().GetFactionManager().GetFactionIndex(faction);
+gameMode.EndGameMode(SCR_GameModeEndData.CreateSimple(SCR_GameModeEndData.ENDREASON_EDITOR_FACTION_VICTORY, -1, ussrIndex));`
+
+This is the same as the code above, however has USSR instead of US.
+
+![image](https://user-images.githubusercontent.com/12444116/169541174-97fa80e0-098a-4601-9e59-7fb7b8a49fe3.png)
+
+Back on the world editor, unCheck the "Draw Shape" as before.
+
+Now your mission should end if there are no USSR troops near the town as a US victory, or if there are no US troops in the town as a USSR victory.
+
 # Publishing Your Scenario
 To publish your scenario we need to give Reforger some more information about it. Make sure you save your world in the world editor and then close it. Reopen the Enfusion Workbench Resource Browser - this should still be open in another window and will look something like this (with different errors):
 ![image](https://user-images.githubusercontent.com/12444116/169387621-551434a7-5d63-48ad-b1e6-c73eeb55005c.png)
