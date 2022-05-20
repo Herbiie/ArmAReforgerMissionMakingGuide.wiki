@@ -228,6 +228,7 @@ I've now updated my mission to have a company of USSR infantry assaulting a plat
 ![image](https://user-images.githubusercontent.com/12444116/169360507-d9f23724-d064-48a9-8b67-147dbe394c9e.png)
 
 # Ending the Mission
+**Extra special thanks to Naizarak, Ex0 and Cunnah for this section!**
 We can't just keep playing indefinitely, so we need a way to end the mission. I'm going to have two endings:
 1. No OPFOR left in the area around the town.
 2. No BLUFOR left in the town.
