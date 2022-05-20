@@ -401,6 +401,65 @@ And finally we need to add the Radio Manager, to let our players talk on their r
 
 ![image](https://user-images.githubusercontent.com/12444116/169603129-4583dc16-9cc6-4141-8931-f5d8f9391113.png)
 
+## Editting the Game Mode
+The Game Mode we've entered is very basic - you just jump straight into the mission without any chance to pick your loadout. When you respawn, you respawn automatically. This means that we're going to have to edit our game mode.
+
+Before we edit it, we want to make a duplicate copy in our own folders. Open up your System layer, set it as active and right click on the GameMod_Plain1 that we added earlier, selecting "Locate Prefab":
+
+![image](https://user-images.githubusercontent.com/12444116/169605711-329cdc42-b0a4-43df-846a-eb9001da659a.png)
+
+This will take the Resource Browser to the file. We want to duplciate this into our own project folder, so right click on the file in the resource browser (not in the hierarchy), and select "Duplicate to 'MyProject'":
+
+![image](https://user-images.githubusercontent.com/12444116/169605866-880857ac-7543-45e4-8846-4e9d35eed520.png)
+
+Give it a name, I called mine GameMode_Herb_COOP. Now your Resource Browser will show new folders going down to the new GameMode:
+
+![image](https://user-images.githubusercontent.com/12444116/169606039-7653861a-f673-45bc-b18d-715ded2608cf.png)
+
+Make sure your world is saved, then right click on the GameMod in the Resource Browser and select "Edit Prefab(s)":
+
+![image](https://user-images.githubusercontent.com/12444116/169606108-ba25e4b2-8da4-4e13-bbfa-ac5764a98a05.png)
+
+This will open it up in the world editor, and should look like this:
+
+![image](https://user-images.githubusercontent.com/12444116/169606177-0a4b7c74-939f-4a17-8a99-33dbd8577c87.png)
+
+We want to remove the SCR_AutomaticRespawnHandlerComponent, which is automatically loading us in, and replace it with the SCR_RespawnBriefingComponent. Right click on the SCR_automaticRespawnHandlerComponent and select "Delete Component":
+
+![image](https://user-images.githubusercontent.com/12444116/169606414-69025c0e-c11a-4cb8-b05f-d92c05b31c3a.png)
+
+Now click on "Add Component":
+
+![image](https://user-images.githubusercontent.com/12444116/169606586-dc440ac4-e454-44a2-a54a-29be953f22f2.png)
+
+Either by scrolling or using the search bar, find "SCR_RespawnBriefingComponent" and click on it:
+
+![image](https://user-images.githubusercontent.com/12444116/169606895-d71796eb-454d-404c-b256-036f5d357698.png)
+
+Do the same to add "SCR_RespawnMenuHandlerComponent" and "SCR_RespawnTimerComponent":
+
+![image](https://user-images.githubusercontent.com/12444116/169608134-7e29576c-31ba-497a-9922-be1b41011ede.png)
+
+
+And click "Save":
+
+![image](https://user-images.githubusercontent.com/12444116/169607007-aef85627-e63e-4706-bd93-38474700d69b.png)
+
+Now reopen your mission world by clicking on the open icon:
+
+![image](https://user-images.githubusercontent.com/12444116/169607084-1ec7e715-34d5-4250-b582-c6204f0046a8.png)
+
+When it's open, we need to remove the current GameMode by right clicking it and selecting "Delete":
+
+![image](https://user-images.githubusercontent.com/12444116/169607228-615546ab-258b-4034-bc6a-e854fabd6169.png)
+
+Then find your new GameMode in the Resource Browser, under ProjectName>Prefabs>MP>Modes>Plain:
+
+![image](https://user-images.githubusercontent.com/12444116/169607344-4adb72f2-7a98-413c-8266-0372df655b0f.png)
+
+I want my mission to be a PvE mission with only the US available, so I'm going back to the Faction Manager under the System layer and and unChecking the "Is Playable" option:
+
+![image](https://user-images.githubusercontent.com/12444116/169608978-75ee0194-006a-4ea7-8720-1e3fe46d3be2.png)
 
 # Publishing Your Scenario
 To publish your scenario we need to give Reforger some more information about it. Make sure you save your world in the world editor and then close it. Reopen the Enfusion Workbench Resource Browser - this should still be open in another window and will look something like this (with different errors):
