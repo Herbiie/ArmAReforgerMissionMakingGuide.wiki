@@ -361,7 +361,7 @@ However, rather than the script above, I add in this script, which changes all t
 Now if all the US soldiers are killed and the player is also killed (even though they respawn), the mission will end as a USSR victory.
 
 
-# Fianlising the scenario
+# Finalising the scenario
 We're almost there! There's a few more bits we need to do before we can call this a mission, however.
 
 ## MP Managers
