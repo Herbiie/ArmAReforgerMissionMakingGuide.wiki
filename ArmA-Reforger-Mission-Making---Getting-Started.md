@@ -1,6 +1,6 @@
 I'll qualify everything I'm about to type with this:
 I don't actually know what I'm doing yet. Cool, let's jump right in!
-Props to Zeal, dave_pilot and Exo for their help, and Damodredd for their support!
+Props to Zeal, Dave_pilot, Naizarak, Cunnah and Ex0 for their help, and Damodredd for their support!
 
 This guide is making missions from scratch - not copying existing missions (which is probably easier to start with). This guide will be continuously updated as I learn to do more things.
 
