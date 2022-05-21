@@ -160,44 +160,8 @@ Your screen should now look somethinglike this:
 
 ![image](https://user-images.githubusercontent.com/12444116/169588722-0c6864a7-1e5f-4f04-8d9a-403e2584d8a9.png)
 
-Delete the // code here and add the following (the wiki code thing is refusing to work):
+Delete the // code here and add the code from [this link](https://pastebin.com/7NB1LDtA).
 
-// Keep count of enemies
-
-protected int m_iCount;
-
-// Set up the filter	
-
-override bool ScriptedEntityFilterForQuery(IEntity ent) {
-SCR_ChimeraCharacter cc = SCR_ChimeraCharacter.Cast(ent); // Set the variable cc as the entity that has entered the trigger (which is ent) but only if it is an SCR_ChimeraCharacter
-if (!cc) return false; // If the entity is not a person, cc will not be set, so filter this entity out
-if (cc.GetFactionKey() != "USSR") return false; // If the entity is not on the USSR faction, filter it out
-if (!IsAlive(cc)) return false; // If the entity is dead, filter it out
-return true;
-}
-	
-// This is an existing event function
-override void OnActivate(IEntity ent)
-{
-++m_iCount; // When activated (by a USSR soldier moving or spawning in), add 1 to the number m_iCount
-}
-
-// This is an existing event function	
-override void OnDeactivate(IEntity ent)
-{	    
---m_iCount; // When deactivated (if the soldier moves out or dies), minus 1 from the number m_iCount
-if (m_iCount <= 0) 
-OnEmptied(); // If m_iCount is 0 (i.e. the trigger is clear) run the onEmptied function
-}
-
-// Set the function OnEmptied
-void OnEmptied()
-{
-SCR_BaseGameMode gameMode = SCR_BaseGameMode.Cast(GetGame().GetGameMode()); // Get the Game Mode
-Faction faction = GetGame().GetFactionManager().GetFactionByKey("US"); // Get the faction for US
-int usIndex = GetGame().GetFactionManager().GetFactionIndex(faction); // Find the faction index number of the faction above
-gameMode.EndGameMode(SCR_GameModeEndData.CreateSimple(SCR_GameModeEndData.ENDREASON_EDITOR_FACTION_VICTORY, -1, usIndex)); // End the game as a victory for the US
-}
 
 So your script looks like this:
 
@@ -215,37 +179,6 @@ This is our first end condition created. If there are no alive USSR soldiers in 
 
 For my mission, I want a second end condition where the mission will end if there are no alive US soldiers in the trigger area. To do this, I follow the exact same procedure, going to create and adding a blank trigger, changing the properties as above, and adding a "User Script."
 
-However, rather than the script above, I add in this script, which changes all the references to USSR to US, and all the references to the US to USSR:
-
-protected int m_iCount2; // keep count of enemies
-    
-    // Set up the filter
-    override bool ScriptedEntityFilterForQuery(IEntity ent) {
-        SCR_ChimeraCharacter cc = SCR_ChimeraCharacter.Cast(ent);
-        if (!cc) return false; // If the entity is not a person, filter it out
-        if (cc.GetFactionKey() != "US") return false; // If the entity does not have the Faction key of USSR, filter it out
-        if (!IsAlive(cc)) return false; // If the entity is dead, filter it out
-        return true; // Otherwise, include it!
-    }
-    
-    override void OnActivate(IEntity ent)
-    {
-        ++m_iCount2; // When activated (i.e. when an alive USSR soldier entity enters), add 1 to the number m_iCount
-    }
-    
-    override void OnDeactivate(IEntity ent)
-    {        
-        --m_iCount2; // When deactivated (i.e. if the soldier leaves or dies) take away 1 to the number m_iCount
-        if (m_iCount2 <= 0) // if m_iCount is now at 0 (or less than 0), run the OnEmptied function below
-            OnEmptied();
-    }
-    
-    void OnEmptied()
-    {
-        SCR_BaseGameMode gameMode = SCR_BaseGameMode.Cast(GetGame().GetGameMode()); // Get the game mode for the end script
-        Faction faction = GetGame().GetFactionManager().GetFactionByKey("USSR"); // Get the winning faction Key
-        int ussrIndex = GetGame().GetFactionManager().GetFactionIndex(faction); // Get the winning faction key's index
-        gameMode.EndGameMode(SCR_GameModeEndData.CreateSimple(SCR_GameModeEndData.ENDREASON_EDITOR_FACTION_VICTORY, -1, ussrIndex)); // End the mission!
-    }
+However, rather than the script above, I add in this script, which changes all the references to USSR to US, and all the references to the US to USSR, at [this link](https://pastebin.com/fnzivzvY).
 
 Now if all the US soldiers are killed and the player is also killed (even though they respawn), the mission will end as a USSR victory.
