@@ -125,7 +125,7 @@ To add a blank trigger, we're going to be using a new menu! So far, we have been
 
 ![image](https://user-images.githubusercontent.com/12444116/169587263-3de6841b-6603-41ca-8d8a-e99d8462876c.png)
 
-Now, either using the search function or just by scrolling down, we need to drag the SCR_BaseTriggerEntity into the map - this adds a completely blank trigger.
+Now, either using the search function or just by scrolling down, we need to drag the SCR_BaseTriggerEntity into the map - this adds a completely blank trigger. **N.B. Make sure you are using SCR_BaseTriggerEntity and not another entity such as BaseGametriggerEntity. SCR_BaseTriggerEntity has certain functions predefined that are used in the script. Using another entity type will not work.**
 
 ![image](https://user-images.githubusercontent.com/12444116/169587425-a9c4834b-6fa4-47b1-b720-e94d5e74172d.png)
 
