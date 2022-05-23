@@ -95,6 +95,7 @@ Unlike ArmA 3, factions are not preset in the game. Each mission can prescribe i
 ![image](https://user-images.githubusercontent.com/12444116/169346518-09be2090-6111-4524-9d94-966e628878c3.png)
 
 If you check the Object Properties you can see that it adds two Playable Factions - the US and USSR, with callsign and arsenal configs already defined:
+
 ![image](https://user-images.githubusercontent.com/12444116/169346739-05b23892-2f8e-4eb6-be2b-5d05fbc79941.png)
 
 ## Loadouts
