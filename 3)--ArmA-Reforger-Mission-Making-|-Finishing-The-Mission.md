@@ -40,7 +40,7 @@ And finally we need to add the Radio Manager, to let our players talk on their r
 The Game Mode we've entered is very basic - you just jump straight into the mission without any chance to pick your loadout. When you respawn, you respawn automatically. This means that we're going to have to edit our game mode.
 
 ### Creating a New PreFab
-Before we edit it, we want to make a duplicate copy in our own folders. Open up your System layer, set it as active and right click on the GameMod_Plain1 that we added earlier, selecting "Locate Prefab":
+Before we edit it, we want to make a duplicate copy in our own folders. Open up your System layer, set it as active and right click on the GameMode_Plain1 that we added earlier, selecting "Locate Prefab":
 
 ![image](https://user-images.githubusercontent.com/12444116/169605711-329cdc42-b0a4-43df-846a-eb9001da659a.png)
 
