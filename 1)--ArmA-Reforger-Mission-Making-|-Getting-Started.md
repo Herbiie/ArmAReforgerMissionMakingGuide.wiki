@@ -1,7 +1,7 @@
 I'll qualify everything I'm about to type with this:
 I don't actually know what I'm doing yet. Cool, let's jump right in!
 
-Massive amount of thanks to **Zeal, Dave_pilot, Naizarak, Cunnah**,, **SneakyAzWhat** and **Ex0** for their help in the ArmA discord, **Useless Fodder** for his twitch stream showing the initial set up, and **Damodredd** for their support!
+Massive amount of thanks to **Zeal, Dave_pilot, Naizarak, Cunnah**, **SneakyAzWhat** and **Ex0** for their help in the ArmA discord, **Useless Fodder** for his twitch stream showing the initial set up, and **Damodredd** for their support!
 
 This guide takes you from having just downloaded ArmA Reforger wondering where the Mission Editor is through to having made a "Clear the town" style COOP mission.
 
