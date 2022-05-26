@@ -160,7 +160,7 @@ Your screen should now look somethinglike this:
 
 ![image](https://user-images.githubusercontent.com/12444116/169588722-0c6864a7-1e5f-4f04-8d9a-403e2584d8a9.png)
 
-Delete the // code here and add the code from [this link](https://pastebin.com/mJqhNfCw).
+Delete the // code here and add the code from [this link](https://pastebin.com/z6sAgQU0).
 
 
 So your script looks like this:
