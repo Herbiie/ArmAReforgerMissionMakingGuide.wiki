@@ -23,6 +23,8 @@ I called mine SCR_HerbTaskManager:
 
 Open the script and copy in the script found [here](https://pastebin.com/e4n0WamK).
 
+**replace all references to SCR_HerbTaskManager to match your filename, and SCR_HerbTaskManagerClass to be YourFileNameClass.**
+
 This script essentially adds to the base task manager, to allow us to tell the manager more easily whcih faction to assign tasks to, and to handle players joining automatically. This was written by Ex0!
 
 Validate this script to make sure it's copied correctly.
