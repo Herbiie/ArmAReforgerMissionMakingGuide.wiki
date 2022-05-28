@@ -218,13 +218,15 @@ Then click on the .. next to the new row:
 ![image](https://user-images.githubusercontent.com/12444116/170822528-4ed74adb-c797-4113-a9f9-b89090db59f4.png)
 
 
-Items such as field dressings are found under ArmaReforger>Prfabs>Items, whereas ammunition is found under ArmaReforger>Prefabs>Weapons>Ammo and grenades under ArmaReforger>Prefabs>Weapons>Grenades:
+Items such as field dressings are found under ArmaReforger>Prfabs>Items, whereas ammunition is found under ArmaReforger>Prefabs>Weapons>Magazines (**NOT Ammo**)and grenades under ArmaReforger>Prefabs>Weapons>Grenades:
 
-![image](https://user-images.githubusercontent.com/12444116/170822609-dc3832b6-66c2-4abf-957a-dedc0037ac03.png)
+![image](https://user-images.githubusercontent.com/12444116/170823744-a1b5f64d-65e6-4791-a4ff-f257739e09c0.png)
+
 
 If you want to add the same item again, add a new row, then click on the row of the item you want to copy (but not in the text field), and select "Copy Value":
 
-![image](https://user-images.githubusercontent.com/12444116/170822658-6bb596d8-85db-4e5e-be0d-fd3de196bde8.png)
+![image](https://user-images.githubusercontent.com/12444116/170823754-b0af1bdd-58cd-4ea2-86aa-99a1d8ad8eeb.png)
+
 
 Then right click on the new row and select "Paste Value":
 
@@ -240,7 +242,7 @@ Then in the new ItemsInitConfigurationItem, select the new target storeage from 
 
 Then add the items you want in this storeage in the same way:
 
-![image](https://user-images.githubusercontent.com/12444116/170823413-fc3d3869-2ca7-451f-83ab-380333b61e03.png)
+![image](https://user-images.githubusercontent.com/12444116/170823801-d24c9f1f-ff1a-42a5-9290-0521082da52a.png)
 
 
 ## Adding the loadouts to the loadout manager
