@@ -128,19 +128,6 @@ You can add the following script to end a task remotely. This means you could en
 `SCR_TriggerTask task = SCR_TriggerTask.Cast(GetWorld().FindEntityByName("YOURTASKNAME"));
         GetTaskManager().FinishTask(task);`
 
-# Making a Mobile Respawn point
-Making a mobile respawn point is exceptionally simple.
-
-Firstly place a vehicle from the vehicle prefabs (ArmaReforger>Prefabs>Vehicles>Wheeled) and place a spawn point.
-
-Then in the hierarchy drag the spawnpointe entity onto the vehicle, so that the vehicle becomes the spawn point's parent entity:
-
-![image](https://user-images.githubusercontent.com/12444116/170818722-7beda6e9-70e2-497b-bba5-e4a7659fc797.png)
-
-![image](https://user-images.githubusercontent.com/12444116/170818726-6d5bda7f-7cd9-4934-813e-717a9fcd62bf.png)
-
-And that's literally it, the spawn point is now attached to the vehicle and will move when the vehicle moves, at whatever offset it currently is at (so if the spawn point is at the back of the vehicle, players will respawn at the back of the vehicle).
-
 # Creating Custom Loadouts
 To create a custom loadout we need to first make the loadout as a "Character" and then add that character to the Loadout Manager.
 
