@@ -1,3 +1,5 @@
+I would strongly recommend using the Night Operations Frameworks, with the tutorial [here](https://nightops.de/arma-reforger-basic-mission-guide/).
+
 I'll qualify everything I'm about to type with this:
 I don't actually know what I'm doing yet. Cool, let's jump right in!
 
