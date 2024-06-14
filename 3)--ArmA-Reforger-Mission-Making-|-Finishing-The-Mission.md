@@ -126,6 +126,71 @@ And select SCR_MenuSpawnLogic:
 
 You will now have the default Spawn Menu to select faction, loadout etc.
 
+## Creating a Briefing
+A scenario wouldn't be complete without a briefing!
+
+In Arma Reforger, the briefings are known as 'Journals.' Find the default journal by going to ArmaReforger>Configs>Journal and selecting JournalDefault.conf:
+
+### Create a Custom Journal
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/4fac4bb7-602a-4c81-9c4a-6d5a7bfc7f52)
+
+Right click on this and select Dupicate to my addon:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/ebc3a496-050d-422e-8192-4913400513c8)
+
+Call it something like JournalMission, and it will appear in the resource browser:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/c84fd797-9406-45b2-9749-943c09960dcf)
+
+Double click on this icon to open the default journal. There will be three SCR_JournalEntry - each one can be for a different faction.
+
+Open up the first SCR_JournalConfig, and type US into Faction Key to make this the briefing for the US Faction:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/132f8e25-8341-4151-b845-22d952f73c9c)
+
+At the moment there are only three entries, Situation, Mission and Execution. Next to Journal Entry Type you have several default headings or you can select a custom heading:
+* Situation
+* Mission
+* Execution
+* Signal
+* Intel
+* Custom
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/17a4c296-1066-4a23-90db-accfbdc78a29)
+
+If you select Custom, then the paragraph heading will be whatever is written under Custom Entry Name:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/19bdbbce-710f-473e-8349-b9301a94e4a9)
+
+Then the paragraph can go into Entry Text:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/e689ad09-2bf9-4bb1-8e5c-0d0ddd7fcc8f)
+
+You can give your entries ID numbers, which will determine which is shown on start by the Journal Entry To Show On Start. Click on Workbench>Save to save the journal.
+
+### Add Journal to Mission
+Go back to the World Editor, and if you need to open your mission world:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/0410ae2e-2844-4a90-a8fa-b8bc7111bcfc)
+
+Click on your game mode, then find SCR_RespawnBriefingComponent in the Object Properties:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/0af1047a-edb4-4280-8619-37e0ae07f087)
+
+Click on the two dots next to Journal Config Path:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/d6257144-71d8-4fdb-ab06-c8c8bb3c8dbf)
+
+Go through your mission folders to Configs>Journal and select your Journal config:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/8a2b3359-cd1f-49bb-a7c6-c818ddf2ee8e)
+
+Then click OK. Now when you preview, when you reach the map screen you will have a briefing in the top left corner:
+
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/fd29bf56-8ec1-418c-95a4-2afe74f6b143)
+
+
+
 
 # Publishing Your Scenario
 To publish your scenario we need to give Reforger some more information about it. Make sure you save your world in the world editor and then close it. Reopen the Enfusion Workbench Resource Browser - this should still be open in another window and will look something like this (with different errors):
