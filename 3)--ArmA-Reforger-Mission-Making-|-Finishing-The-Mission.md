@@ -61,21 +61,20 @@ This will open it up in the world editor, and should look like this:
 ![image](https://user-images.githubusercontent.com/12444116/169606177-0a4b7c74-939f-4a17-8a99-33dbd8577c87.png)
 
 ### Adding components to PreFab
-We want to remove the SCR_AutomaticRespawnHandlerComponent, which is automatically loading us in, and replace it with the components needed for a respawn menu. Right click on the SCR_automaticRespawnHandlerComponent and select "Delete Component":
+We want to add a few new components. The first two are SCR_RespawnTimerComponent and SCR_RespawnBriefingComponent. These will add a respawn timer and will allow us to add a briefing a bit later.
 
-![image](https://user-images.githubusercontent.com/12444116/169606414-69025c0e-c11a-4cb8-b05f-d92c05b31c3a.png)
+To add a new component, click on "+ Add Component" at the bottom right side of the screen:
 
-Now click on "Add Component":
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/36957f49-1cee-4737-81ef-76986bb595d2)
 
-![image](https://user-images.githubusercontent.com/12444116/169606586-dc440ac4-e454-44a2-a54a-29be953f22f2.png)
+Then search for SCR_RespawnTimerComponent:
 
-Either by scrolling or using the search bar, find "SCR_RespawnBriefingComponent" and click on it:
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/37140864-23a2-4ec1-bf3d-e6e26a7db8ac)
 
-![image](https://user-images.githubusercontent.com/12444116/169606895-d71796eb-454d-404c-b256-036f5d357698.png)
+And then click on SCR_RespawnTimerComponent, which will add a respawn timer with a default respawn of 10 seconds. This can be changed by adjusting the Respawn Time variable:
 
-Do the same to add "SCR_RespawnMenuHandlerComponent" and "SCR_RespawnTimerComponent":
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/1755c0e0-8df6-4ce4-901d-b0f396c81f3a)
 
-![image](https://user-images.githubusercontent.com/12444116/169608134-7e29576c-31ba-497a-9922-be1b41011ede.png)
 
 And click "Save":
 
