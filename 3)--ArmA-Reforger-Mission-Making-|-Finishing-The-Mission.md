@@ -99,62 +99,32 @@ I want my mission to be a PvE mission with only the US available, so I'm going b
 
 ![image](https://user-images.githubusercontent.com/12444116/169608978-75ee0194-006a-4ea7-8720-1e3fe46d3be2.png)
 
-## Setting up Mission Introduction
-The Respawn Briefing Component can be used to add some introduction text to your respawn loadout. You can have hints across the top and then **either** a description or a list of victory conditions:
+### Setting Up the Respawn Menu
+At the moment, our players just spawn in at the spawn point and get a random loadout. If they die, they'll just spawn there again. We want to add a respawn menu!
 
-![image](https://user-images.githubusercontent.com/12444116/169655313-7e0e8330-b016-4eb5-ade1-74414a2983f0.png)
+Edit your GameMode prefab again by finding it in the Resource Browser, right clicking and selecting 'Edit Prefab' (Make sure you've saved your world first).
 
+Under Object Properties find SCR_RespawnSystemComponent:
 
-Click on your Game Mode, then click on SCR_RespawnBriefingComponent:
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/728b8247-f1f7-45e1-b8a5-accfd01e89cb)
 
-![image](https://user-images.githubusercontent.com/12444116/169653074-d86c896d-f7a8-4bc0-9856-4ab564e5b066.png)
+Then, next to Spawn Logic click on the return arrow to reset the logic:
 
-Go down to the properties and click on "set class" next to the word Info and the grey circle thing, selecting SCR_UIInfo:
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/86ce94fe-627b-483f-a9f6-cf4ebdb087a2)
 
-![image](https://user-images.githubusercontent.com/12444116/169653112-c20b4da1-5523-4e08-88e8-d3e2b469823e.png)
+You should now have a menu that looks like this:
 
-![image](https://user-images.githubusercontent.com/12444116/169653120-d8957c8b-4a1d-4de3-bb7b-bdc47c239f96.png)
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/8ba20f04-06f4-4104-92b4-01711ee27bb5)
 
-Type in a name (this does not appear in the UI), I've used "UIInfo", and type in a mission description. You can use <br/> in the Description to create new lines - I recommend typing it out in notepad first and copying it in! Remember that there is limited space and you can't scroll up or down:
+Click on 'Set Class':
 
-![image](https://user-images.githubusercontent.com/12444116/169653351-5bad8380-f6d1-4d4d-8a26-ae0af2eed42f.png)
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/793d9bf9-c1af-4d50-bf36-45a057028a9b)
 
-You can select an icon, although it's optional. This needs to be a square image (.edds format) in either the base game or your mission folder. Select this by clicking on the .. icon. This icon is shown at the top of the screen on the banner, however is overwritten by hints:
+And select SCR_MenuSpawnLogic:
 
-![image](https://user-images.githubusercontent.com/12444116/169653693-93e590a6-6010-4d36-a88a-083177625889.png)
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/fe3e96c1-d73f-4505-8426-90095db44847)
 
-It will give you a preview, and you can search for .edds to find all of the images already created.
-
-Select a Simple Briefing Background - you can use a pre-existing one or add a new image (see below regarding importing images). I've used the Conflict_HintBanner_1_UI.edds. Select this by clicking on the .. and picking the image you want from the selection. This banner is also overwritten by hints.:
-
-![image](https://user-images.githubusercontent.com/12444116/169653213-1d4fb9b4-f93d-461c-a96f-56b53d908a5b.png)
-
-### Game Mode Hints
-Hints will appear at the top of the screen on top of a banner.
-
-Add a hint by clicking on the + icon next to Game Mode Hints:
-
-![image](https://user-images.githubusercontent.com/12444116/169653913-346ca2a0-479e-43aa-a15c-5034f2de11ed.png)
-
-And select SCR_UIInfo from the list:
-
-![image](https://user-images.githubusercontent.com/12444116/169653930-987e8867-d366-4dfa-ab43-88f1fc7514af.png)
-
-Both the Name and Description will appear at the top of the screen, with the icon as a background image. Add the icon as above - the three Conflict_HintBanner images are the correct size (the screenshots will appear distorted).
-
-![image](https://user-images.githubusercontent.com/12444116/169654210-3a5831e9-28f2-440e-b91f-0d46ca521c86.png)
-
-### Win Conditions
-To add new Win Conditions, click on the + next to Win Condition. These conditions have no function other than the briefing, **however they will overwrite the description shown above**:
-
-![image](https://user-images.githubusercontent.com/12444116/169654915-651f7698-89ed-4bb9-80d7-0448a6f9f2ac.png)
-
-The drop down will determine which icon is next to the victory condition:
-
-![image](https://user-images.githubusercontent.com/12444116/169655097-372362e8-f9cf-4c7f-bb06-006e10e7957d.png)
-![image](https://user-images.githubusercontent.com/12444116/169655155-9782fb71-0ea1-43a8-8349-d23b24e47cfb.png)
-
-The name does not add any text to the briefing, however the description is shown next to the icon.
+You will now have the default Spawn Menu to select faction, loadout etc.
 
 
 # Publishing Your Scenario
