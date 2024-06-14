@@ -21,15 +21,14 @@ We'll have to force a faction, otherwise if we try to preview it won't know what
 
 ![image](https://user-images.githubusercontent.com/12444116/169351985-7bddf951-88b7-4be6-b675-d53bb7fc9fb6.png)
 
-On Object Properties at the right, click on the component "SCR_AutomaticRespawnHandlerComponent":
+On Object Properties at the right, click on the component "SCR_RespawnSystemComponent":
 
-![image](https://user-images.githubusercontent.com/12444116/169352156-c7a819c8-7303-4d6f-9cc5-b8c95116c228.png)
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/3ad1adfa-cbde-4be3-920a-e6b068d9ec83)
 
-Then select Forced Faction as the US (you can also force a loadout, otherwise you'll be randomly assigned one of the US loadouts). **We will be changing this later on - it's only for testing purposes at the moment!**:
 
-![image](https://user-images.githubusercontent.com/12444116/169352284-adfe5afd-0bbc-477a-80d2-d0f0a2be1316.png)
+Then select Forced Faction as the US, which is the number 0 (0 for US, 1 for USSR) (you can also force a loadout, otherwise you'll be randomly assigned one of the US loadouts). **We will be changing this later on - it's only for testing purposes at the moment!**:
 
-**If you get a -1, try saving the world and reopening it, or even just clicking on a different object then clicking back on. Alternatively you can use numbers from an array - so in this case the US is 0 and the USSR 1, as the US is the first faction in the Faction Manager**
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/e0f1294a-ec22-4c39-ba79-ba550561a6e5)
 
 Exciting times - at this point you can actually join the game! Click on the green "Play" icon to spawn in!
 ![image](https://user-images.githubusercontent.com/12444116/169351499-04f09e09-93ed-4c44-b8da-d7807a071c96.png)
@@ -37,7 +36,7 @@ Exciting times - at this point you can actually join the game! Click on the gree
 
 ![image](https://user-images.githubusercontent.com/12444116/169352393-0562edb3-8b36-4656-aee2-a5beeeb99660.png)
 
-Press "Escape" on your keyboard to return to the editor.
+Quitting reforger in the preview will return you to the world editor. You can also play the preview full screen by selecting the drop down next to the preview button in the world editor, and ticking "Play Fullscreen".
 
 # Adding AI
 Now we need some people to shoot...
@@ -160,7 +159,7 @@ Your screen should now look somethinglike this:
 
 ![image](https://user-images.githubusercontent.com/12444116/169588722-0c6864a7-1e5f-4f04-8d9a-403e2584d8a9.png)
 
-Delete the // code here and add the code from [this link](https://pastebin.com/z6sAgQU0).
+Delete the // code here and add the code from [this link](https://pastebin.com/mZaPaxFj).
 
 
 So your script looks like this:
