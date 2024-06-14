@@ -256,13 +256,10 @@ Fill in all of the fields (screenshots and tags are not required but help!) and 
 
 ![image](https://user-images.githubusercontent.com/12444116/169403041-46b6e361-16cf-4b2c-aca5-e5ae90dfcee5.png)
 
-You then need to "Bundle" your project before it uploads by clicking the "Bundle" button":
+You now don't need to Bundle the mission - it'll do this automatically. Mine didn't like using the imported preview.jpg so I had to change it to the original file location on my desktop:
 
-![image](https://user-images.githubusercontent.com/12444116/169403076-2ca71a7d-c8ea-4501-acc5-93a53dc6d820.png)
+![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/d84c9678-2e3c-47b6-836c-74a0e51863c9)
 
-If it works you will get this screen, yay:
-
-![image](https://user-images.githubusercontent.com/12444116/169403258-858eef1a-68c5-4189-b4bd-837e623ccfa4.png)
 
 Then click "Publish", and your mission will upload to the workshop! If you uploaded as "Test" you will have to select the "Test Mods" selection in the filters in the workshop in order to view the mission:
 
