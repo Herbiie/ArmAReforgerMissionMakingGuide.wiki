@@ -76,6 +76,8 @@ And then click on SCR_RespawnTimerComponent, which will add a respawn timer with
 ![image](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/assets/12444116/1755c0e0-8df6-4ce4-901d-b0f396c81f3a)
 
 
+Do the same for SCR_RespawnBriefingComponent, however we will be changing this soon!
+
 And click "Save":
 
 ![image](https://user-images.githubusercontent.com/12444116/169607007-aef85627-e63e-4706-bd93-38474700d69b.png)
