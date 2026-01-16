@@ -49,7 +49,13 @@ Firstly, change your active layer back to system. Then navigate in the Resource 
 
 
 
-Now we've done this, we need to add a Navmesh. This tells the AI where it can move. Click on the SCR_AIWorld_1 and select "NavmeshWorldComponent" from the Object Properties:
+Now we've done this, we need to add a Navmesh. This tells the AI where it can move. Click on the SCR_AIWorld_1 and click on 'set class' next to 'Navmesh Files Config:
+
+<img width="486" height="696" alt="image" src="https://github.com/user-attachments/assets/a0b81edf-bcdd-4b02-a450-5eca63baae59" />
+
+
+
+Then select "NavmeshWorldComponent" from the Object Properties:
 
 ![image](https://user-images.githubusercontent.com/12444116/169353529-4e5c3a93-ae19-4c2f-8acd-2a3eb474b2a1.png)
 
