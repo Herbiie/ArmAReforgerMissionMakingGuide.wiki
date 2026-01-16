@@ -44,8 +44,9 @@ Now we need some people to shoot...
 ## Adding AI World
 Before we add any AI groups, however, we need to add what's called an "AI World." This is basically activating the AI - I suspect there's some clever functionality to this to allow modding of AI behaviour, but for now we'll go with the default prefab.
 
-Firstly, change your active layer back to system. Then navigate in the Resource Browser to ArmAReforger>Prefabs>AI and drag "SCR_AIWorld_Eden.et" into the map:
-<img width="1307" height="424" alt="image" src="https://github.com/user-attachments/assets/dee826fd-e2b0-4ebe-b91f-44ff3b8a0c6c" />
+Firstly, change your active layer back to system. Then navigate in the Resource Browser to ArmAReforger>Prefabs>AI and drag "SCR_AIWorld.et" into the map:
+![image]https://github.com/user-attachments/assets/3985c06a-092c-45c6-8c9a-d97987ae5328)
+
 
 Now we've done this, we need to add a Navmesh. This tells the AI where it can move. Click on the SCR_AIWorld_1 and select "NavmeshWorldComponent" from the Object Properties:
 
