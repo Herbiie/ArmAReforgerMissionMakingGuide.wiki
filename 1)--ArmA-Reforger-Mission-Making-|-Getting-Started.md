@@ -41,14 +41,6 @@ At the moment we have the Everon map open in the editor - so you are editing the
 
 Now it'll probably drop you back in the ocean at the bottom left hand corner, but don't worry, you can navigate back to the island in the same way!
 
-Now one of the things we don't want to do is to accidentally move buildings around when we're trying to place things. So right click on the default layer under Eden and click on "Lock." You'll still be able to select objects on the Eden default layer, however you won't be able to delete or edit things.
-
-![image](https://user-images.githubusercontent.com/12444116/169341248-f448d2a2-a6a0-44a4-a000-23a46f05445c.png)
-
-When it's locked the layer should look like this:
-
-![image](https://user-images.githubusercontent.com/12444116/169341460-30d55dd4-072e-47d6-85ca-c87530d7ff2b.png)
-
 Now we need to save our Sub Scene. First, we need to create a new folder in the project folder called "Worlds." (**N.B. When writing this tutorial the first time around I did not do this bit before creating my Sub Scene so some of the screenshots may not match**). Go back to the Resource Browser, it should still be open as a different window to the World Editor.
 
 When in the Resource Browser click on "create" (**ignore the files in my project folder, this is a mistake**):
