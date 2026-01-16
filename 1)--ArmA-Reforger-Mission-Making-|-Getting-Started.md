@@ -100,14 +100,13 @@ Once you've added it, if you check the Object Properties you'll see 10 Player Lo
 
 ![image](https://user-images.githubusercontent.com/12444116/169347989-fd6437e3-d452-4198-974c-88b1bd964021.png)
 
-## Perception and HitReg Managers
-Now in order for the game to work properly, you need to drop in prefab Perception and HitReg managers. Honestly right now I'm not 100% sure what they do, except that perception is to do with seeing things and hitreg helps manage hit registration in multiplayer.
+## Perception Managers
+Now in order for the game to work properly, you need to drop in prefab Perception manager. Honestly right now I'm not 100% sure what it does, except that it has something to do with seeing things.
 
-The prefab perception manager can be found under ArmAReforger>Prefabs>World>Game and the HitReg manager under ArmA Reforger>Prefabs>MP:
+The prefab perception manager can be found under ArmAReforger>Prefabs>World>Game:
 
 ![image](https://user-images.githubusercontent.com/12444116/169348404-9ee347a3-045a-4697-b2f6-6ab326cd1612.png)
 
-![image](https://user-images.githubusercontent.com/12444116/169348510-572999eb-5eb9-48f5-9acb-c92a893bcc6d.png)
 
 OK, we're now ready to start creating a mission! Your hierarchy should look something like this:
 
