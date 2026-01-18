@@ -382,6 +382,19 @@ Repeat this for the other three waypoints:
 
 <img alt="image" src="https://github.com/user-attachments/assets/b972669c-bd4e-430e-94f6-177e62e2b2ea" />
 
+Now go back to Group2, and in the Waypoints category where is says 'Waypoint Set' click 'set class':
+
+<img alt="image" src="https://github.com/user-attachments/assets/52d3a859-12ba-4d52-9192-20e8bea7288e" />
+
+Click the '+' next to Layer Name:
+
+<img alt="image" src="https://github.com/user-attachments/assets/71ed09bb-dfa8-4eae-bc04-1d86558cd03b" />
+
+Then add lines for patrolwp1, patrolwp2, patrolwp3, patrolwp4, and patrolCycle:
+
+<img alt="image" src="https://github.com/user-attachments/assets/daaf8df1-57cb-495d-9c1f-4842e5c1251b" />
+
+
 This group will now continuously patrol through the four waypoints.
 
 Our objective is now thoroughly defended!
@@ -410,13 +423,15 @@ Scroll down to where it says Task. You can give your task a Title and Descriptio
 
 <img alt="image" src="https://github.com/user-attachments/assets/798964b0-9b1b-4f87-9a57-5053ed4b684d" />
 
-In the Resource Browser, find SlotTriggerClearArea.et, and drag this onto your task layer:
+In the Resource Browser, find SlotClearArea.et, and drag this onto your task layer:
 
-<img alt="image" src="https://github.com/user-attachments/assets/383971bf-c841-452c-aebe-83e17a38dfac" />
+<img alt="image" src="https://github.com/user-attachments/assets/26e387f3-e116-46d8-8c6d-d55388a9d73e" />
 
-Rename this something like Objective Gold Task Trigger and click on SCR_ScenarioFrameworkSlotTrigger:
 
-<img alt="image" src="https://github.com/user-attachments/assets/d020af89-ec1f-4058-835b-209f08d98d6b" />
+Rename this something like Objective Gold Task Slot and click on SCR_ScenarioFrameworkSlotClearArea:
+
+<img alt="image" src="https://github.com/user-attachments/assets/71eea6db-50fc-4d8c-ae54-a12d432bd6c1" />
+
 
 When you add this slot you will see a little pink bubble appear:
 
