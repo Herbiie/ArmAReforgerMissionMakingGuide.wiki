@@ -136,30 +136,6 @@ I still get a white box next to the name (working on it):
 
 ![image](https://user-images.githubusercontent.com/12444116/170823454-8065961b-bce4-43f4-849a-9505948c792e.png)
 
-
-# Creating a trigger that only activates when a player enters it
-If order to make a trigger that activates only on players we need to first create a trigger as normal, but then when we go to script the filter (which before filters out by faction), we need to add a filter to check for players.
-
-There's no isPlayer command as with SQF, but we can write this command like this:
-
-`bool IsPlayer(IEntity ent) // Tell the game that we are making a new boolean (something that is either true or false) called "IsPlayer" and that the parameter for this boolean is an IEntity that we will call ent in the script
-{
-  int playerId = GetGame().GetPlayerManager().GetPlayerIdFromControlledEntity(ent); // this code gets a number for the player ID, which is the entity is a player will always be more than 0, and calls it playerId
-  return playerId > 0; // Then if playerId is more than 0, meaning that the entity is a player, return it as TRUE, if not return it as FALSE
-}`
-
-Then when we add the ScriptedEntityFilterForQuery we can use IsPlayer to only apply to players:
-
-`override bool ScriptedEntityFilterForQuery(IEntity ent) {
-        SCR_ChimeraCharacter cc = SCR_ChimeraCharacter.Cast(ent);
-        if (!cc) return false; // If the entity is not a person, filter it out
-        if (!IsPlayer(cc) return false; // If the entity is not a player, filter it out
-        if (!IsAlive(cc)) return false; // If the entity is dead, filter it out
-        return true; // Otherwise, include it!
-    }`
-
-So your final user script should look like [this](https://pastebin.com/rGT8xxjH).
-
 # Balance AI on Player Count
 
 If your AI slot you will see this button under the Balance category:
@@ -169,5 +145,129 @@ If your AI slot you will see this button under the Balance category:
 If you tick this then Reforger will look to see how many players are in the game and balance the group accordingly, spawning in units from the prefab group in order until there are as many units as it thinks necessary.
 
 You can use the 'Min Units in Group' to set a minimum number of characters to spawn.
+
+# Add a Second Destroy Objective
+
+We've now going to add a second objective, in my case Objective Silver, where players must destroy a USSR command truck slightly further down the road.
+
+## Add Task Destroy Layer
+
+Under our ObjectivesArea, we want to make another task. Go to the components section in the Resource Browser (ArmaReforger>Prefabs>Systems>ScenarioFramework>Components if you haven't starred it), and drag a LayerTaskDestroy.et into ObjectivesArea:
+
+<img alt="image" src="https://github.com/user-attachments/assets/4814f866-fdcd-48fe-b3da-41415961d0be" />
+
+Then call this 'ObjectiveSilver':
+
+<img alt="image" src="https://github.com/user-attachments/assets/c1679854-6718-4bcc-be40-5e41a3697911" />
+
+Click on SCR_ScenarioFrameworkLayerTaskDestroy:
+
+<img alt="image" src="https://github.com/user-attachments/assets/b712ade5-b71d-4515-9aa5-244cdb2151b5" />
+
+Scroll down to the Task category, and change the Task Title and Task Description as appropriate:
+
+<img alt="image" src="https://github.com/user-attachments/assets/7ad95daa-5084-4793-adfe-f3e237150718" />
+
+Use the ground manipulation tool to move it to where you want your destroy objective to be:
+
+<img alt="image" src="https://github.com/user-attachments/assets/62fa6436-d614-4e3e-b1f3-5ccb1de838fc" />
+
+
+Then find SlotDestroy.et in the resource browser, and drag this onto ObjectiveSilver:
+
+<img alt="image" src="https://github.com/user-attachments/assets/d26db86d-f3b9-4593-b625-7c04c97503db" />
+
+Rename this to be ObjectiveSilverTaskSlot, and click on SCR_ScenarioFrameworkSlotDestroy:
+
+<img alt="image" src="https://github.com/user-attachments/assets/d0b68601-0ef6-4434-97bb-1f78e9875512" />
+
+Scroll down to 'Object To Spawn.' Whatever we select here is what needs to be destroyed in order to fulfill the objective - this could be a vehicle or a destrucible piece of terrain. Click on the '..' to select the object:
+
+<img alt="image" src="https://github.com/user-attachments/assets/46b986cc-f5c4-41e7-b449-c88eee0f1a39" />
+
+For mine, I am picking the command variant of the Ural 4320, so navigate to ArmaReforger>Prefabs>Vehicles>Wheeled>Ural4320 and select Ural4320_command.et, then click OK:
+
+<img alt="image" src="https://github.com/user-attachments/assets/4fe0c57c-3c67-498c-a274-2aac90fa4c71" />
+
+Now you will have a second task, to destroy the truck. Once the command truck has been destroyed, the task will be completed.
+
+## Add an AI Group defending it
+
+Using the same process as before, add an AI group with a defend waypoint at the truck - but instead of creating a new layer, simply add the AI and the waypoint slots to the LayerTaskDestroy:
+
+<img alt="image" src="https://github.com/user-attachments/assets/7dcf748f-1d51-435a-a139-415abcca719f" />
+
+## Make Second Objective Spawn After First Objective Complete
+
+At the moment both objectives will spawn at the same time. However, we want them to spawn one after the other. The first thing we need to do is stop the ObjectiveSilver layer from spawning straight away.
+
+Click on ObjectiveSilver in the Hierarchy:
+
+<img alt="image" src="https://github.com/user-attachments/assets/5145e3fb-58b8-4872-9d35-7095c93b8a52" />
+
+Then click on SCR_ScenarioFrameworkLayerTaskDestroy in the properties on the right:
+
+<img alt="image" src="https://github.com/user-attachments/assets/1f99df92-0a23-45aa-b8a3-4828bc3c5f7d" />
+
+Scroll down to where it says 'Actiation' and click the drop down next to 'Activation Type':
+
+<img alt="image" src="https://github.com/user-attachments/assets/2beb1f90-9ec8-4b57-bc4b-55f1d55e05ca" />
+
+Select ON_TRIGGER_ACTIVATION from the dropdown:
+
+<img alt="image" src="https://github.com/user-attachments/assets/40453673-f396-4df6-9b5f-c19754a2d027" />
+
+Now this objective won't spawn until it is triggered.
+
+To trigger it, we need to go back to our ObjectiveGoldTask:
+
+<img alt="image" src="https://github.com/user-attachments/assets/47075143-7db2-46d0-b180-13b7f6278a5b" />
+
+Click on SCR_ScenarioFrameworkLayerTaskClearArea:
+
+<img alt="image" src="https://github.com/user-attachments/assets/bc45dcd2-d91c-47bc-b8b8-55b8164d80cd" />
+
+Scroll down to the Task State Changed Actions - where we are currently ending the mission. Click on End Mission, and then click the '-'- icon to remove it:
+
+<img alt="image" src="https://github.com/user-attachments/assets/93e41f84-64aa-488d-99f7-81472bb37ec0" />
+
+Now click the '+' icon add a new action:
+
+<img alt="image" src="https://github.com/user-attachments/assets/c320eee0-cb49-4bc8-9e32-e993979c405f" />
+
+Select SCR_ScenarioFrameworkActionSpawnObjects from the menu:
+
+<img alt="image" src="https://github.com/user-attachments/assets/91991a30-7226-4282-9ff1-27abc77e2821" />
+
+Open the Spawn Objects menu and click the '+' icon next to Name Of Objects To Spawn On Action:
+
+<img alt="image" src="https://github.com/user-attachments/assets/18a33e2d-b6e7-43a9-8d6b-d8fa8faede3e" />
+
+Then type in ObjectiveSilver:
+
+<img alt="image" src="https://github.com/user-attachments/assets/f89d84cd-b237-4bd0-8d0e-d423a00a32af" />
+
+Now, once Objective Gold is completed, Objective Silver will spawn.
+
+You can now add the End Mission action to the Objective Silver task layer, the same as in Part 2.
+
+
+## Add a New Spawn point
+
+When we've completed Objective Gold, we don't want to be running back all the way from our original spawn point! That's crazy!
+
+So, we can add another spawn point by simply adding another slot.et to ObjectiveSilver:
+
+<img alt="image" src="https://github.com/user-attachments/assets/2d7e72b0-4d90-45ca-a53f-ffb4554646dc" />
+
+Which we can then call 'Spawn2Slot', and use the ground maniuplation tool to move it back to Objective Gold.
+
+Then, the same as the first waypoint, we can add the object to spawn to be to Spawn_US.et. Now when Objective Silver spawns, it will also spawn a new spawn point at Objective Gold.
+
+
+
+
+
+
 
 
