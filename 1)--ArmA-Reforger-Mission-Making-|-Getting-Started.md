@@ -312,9 +312,9 @@ Call this layer 'Phase0' and click OK:
 
 <img alt="image" src="https://github.com/user-attachments/assets/8043c934-7e6b-463b-bb30-8440c50ce095" />
 
-Do the same again and create another layer called Phase1, so you should end up with this:
+Do the same again and create another layer called Objectives, so you should end up with this (I have had to rename some things for screenshots, so you won't have the blue arrows next to Objectives or Phase0):
 
-<img alt="image" src="https://github.com/user-attachments/assets/bea0862b-dd0c-4c09-a4a2-25fb51b17232" />
+<img alt="image" src="https://github.com/user-attachments/assets/156f8783-8d4d-4bc4-8856-971ac40556a9" />
 
 
 Excellent! We are now ready to start making our scenario!
