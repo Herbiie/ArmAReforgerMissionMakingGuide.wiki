@@ -1,7 +1,7 @@
 # Hierarchy
 The Arma Reforger Scenario uses Areas, Layers and Slots to organise the framework. This is because the Scenario Framework is based around the Combat Operations scenario, with different areas spawning different missions (or layers) randomly. They can also be used to make tasks and units be created dyanmically - however for this guide we will just be using their basic functionality.
 
-* Areas - This is the top level in the hierarchy, and is best thought of as each 'Part' of the mission being a different area. Say your scenario had two different missions each on either side of the island, you could have these as two seperate areas.
+* Areas - This is the top level in the hierarchy, and is only used for organisation or when doing random objectives.
 * Layers - This is the middle level of the hierachy, sitting under the Areas. Each Task will be a layer, and you can have layers for spawning different AI groups in.
 * Slot - This is the lowest level of the hierarchy and actually spawns in different units.
 
@@ -190,18 +190,19 @@ Now when you press the play button, you will get the Reforger spawn menu and be 
 It's time to give you something to kill!
 
 
-Set the phase 1 layer as your Active layer by right clicking and and selecting 'Set as Active':
+Set the objectives layer as your Active layer by right clicking and and selecting 'Set as Active':
 
-<img alt="image" src="https://github.com/user-attachments/assets/37d99160-bf9b-4eaf-bc61-a202daa28514" />
+<img alt="image" src="https://github.com/user-attachments/assets/b08539b9-5e22-4b58-a000-19f19522c06f" />
 
 
 Go to where your objective is going ot be, and click and drag Area.et into the centre of it:
 
 <img alt="image" src="https://github.com/user-attachments/assets/aa34fa15-dd67-4fdd-a6ee-d1b4c6bd614c" />
 
-Rename this area to be called Phase1Area:
+Rename this area to be called ObjectivesArea:
 
-<img alt="image" src="https://github.com/user-attachments/assets/53764a95-de35-4d00-9c7d-5fa936f4db30" />
+<img alt="image" src="https://github.com/user-attachments/assets/4d9d4fc6-7d01-4085-97c2-4a9d2280e3ac" />
+
 
 We're now going to create 3 layers under this area - one for an AI group defending the town, one for an AI group patrolling around the edges of the town, and one for the task telling the player to clear the town.
 
@@ -209,7 +210,7 @@ We're now going to create 3 layers under this area - one for an AI group defendi
 
 We need some troops to defend our town against the Imperialist American dogs.
 
-First, add a Layer.et to Phase1Area:
+First, add a Layer.et to ObjectivesArea (called Phase1Area in screenshot):
 
 <img alt="image" src="https://github.com/user-attachments/assets/ee2f33f9-177f-4092-b6f7-d81266bb47ae" />
 
@@ -300,7 +301,7 @@ Now we don't just want a single group of enemies defending the objective, we wan
 
 We're going to use a different layer for this group - you could use the same one, but it's good practise to split things up otherwise it might get hard to track.
 
-So, again drag a Layer.et under Phase1Area:
+So, again drag a Layer.et under ObjectivesArea (called Phase1Area in screenshot):
 
 <img alt="image" src="https://github.com/user-attachments/assets/f6103cc3-6383-4b87-910f-7053e5131482" />
 
@@ -403,7 +404,7 @@ Our objective is now thoroughly defended!
 
 Now, the last part is to add a task that is completed when the objective is clear. We can use this same task to end the missions as well.
 
-Find LayerTaskClearArea.et in the Resource Browser, and drag it into Phase1Area:
+Find LayerTaskClearArea.et in the Resource Browser, and drag it into ObjectivesArea (called Phase1Area in screenshot):
 
 <img alt="image" src="https://github.com/user-attachments/assets/edee0ffe-b32c-4d3c-b8f1-b4e5a8e03a6b" />
 
