@@ -160,6 +160,14 @@ Then when we add the ScriptedEntityFilterForQuery we can use IsPlayer to only ap
 
 So your final user script should look like [this](https://pastebin.com/rGT8xxjH).
 
+# Balance AI on Player Count
 
+If your AI slot you will see this button under the Balance category:
+
+<img alt="image" src="https://github.com/user-attachments/assets/4694fc68-1c96-462d-85df-8efd5b1b725a" />
+
+If you tick this then Reforger will look to see how many players are in the game and balance the group accordingly, spawning in units from the prefab group in order until there are as many units as it thinks necessary.
+
+You can use the 'Min Units in Group' to set a minimum number of characters to spawn.
 
 
